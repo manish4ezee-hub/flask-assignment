@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Form</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 2rem; }
+      form { max-width: 320px; display: grid; gap: 0.75rem; }
+      input, button { padding: 0.6rem; }
+      .error { color: #b00020; margin-top: 1rem; }
+    </style>
+  </head>
+  <body>
+    <h1>Student Registration</h1>
+    <form action="/submit" method="post">
+      <label>Name</label>
+      <input name="name" required>
+      <label>Email</label>
+      <input name="email" type="email" required>
+      <button type="submit">Submit</button>
+    </form>
+
+    {% if error %}
+      <div class="error">{{ error }}</div>
+    {% endif %}
+  </body>
+</html>

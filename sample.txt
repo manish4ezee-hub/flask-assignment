@@ -1,0 +1,3 @@
+Hello World!
+This file is created using Python.
+Learning File Handling.
