@@ -16,6 +16,7 @@ db = None
 collection = None
 
 
+
 def load_local_submissions():
     if not os.path.exists(DATA_FILE):
         return []
