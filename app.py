@@ -97,5 +97,14 @@ def get_data():
         data = list(student_collection.find({}, {"_id": 0}))
 
     return jsonify(data)
+@app.route('/view', methods=['GET'])
+def get_data():
+    student_collection = get_collection()
+    if student_collection is None:
+        data = load_local_submissions()
+    else:
+        data = list(student_collection.find({}, {"_id": 0}))
+
+    return jsonify(data)
 if __name__ == '__main__':
     app.run(debug=True)
